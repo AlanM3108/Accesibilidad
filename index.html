@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NBA - Historia, Jugadores y Contacto</title>
+    <meta name="description" content="Página informativa sobre la NBA con historia, recursos, tabla de jugadores y formulario de contacto." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" role="banner">
+      <div class="container header-content">
+        <img
+          class="logo"
+          src="https://upload.wikimedia.org/wikipedia/en/0/03/National_Basketball_Association_logo.svg"
+          alt="Logo oficial de la NBA"
+          width="64"
+          height="96"
+          loading="lazy"
+        />
+        <div class="title-block">
+          <h1>NBA</h1>
+          <p class="tagline">Historia, jugadores destacados y recursos</p>
+        </div>
+      </div>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <ul class="container nav-list">
+          <li><a href="#que-es-nba">¿Qué es la NBA?</a></li>
+          <li><a href="#historia">Historia</a></li>
+          <li><a href="#recursos">Recursos</a></li>
+          <li><a href="#jugadores">Jugadores</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="contenido" class="container" role="main">
+      <section id="que-es-nba" class="section">
+        <header>
+          <h2>¿Qué es la NBA?</h2>
+        </header>
+        <div class="grid two-cols">
+          <article>
+            <p>
+              La National Basketball Association (NBA) es la liga profesional de baloncesto
+              más importante del mundo. Fundada en 1946 (como BAA) y fusionada con la NBL en 1949,
+              la NBA agrupa a 30 franquicias (29 en Estados Unidos y 1 en Canadá) y reúne a muchos de los
+              mejores jugadores del planeta.
+            </p>
+            <p>
+              La temporada se compone de fase regular y <em>playoffs</em>, finalizando con las
+              <strong>Finales de la NBA</strong> para coronar al campeón. La liga ha sido hogar de leyendas como
+              Michael Jordan, Magic Johnson, Larry Bird, Kobe Bryant y LeBron James.
+            </p>
+          </article>
+          <figure class="hero-figure">
+            <img
+              src=""
+              alt="Balón de baloncesto sobre la cancha"
+              loading="lazy"
+            />
+            <figcaption>El baloncesto es el corazón de la NBA.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="historia" class="section">
+        <header>
+          <h2>Datos históricos generales</h2>
+        </header>
+        <p>
+          Desde su origen, la NBA ha evolucionado en reglas, ritmo de juego y estilo. La línea de tres puntos se introdujo en 1979–80, revolucionando la estrategia ofensiva.
+          Las dinastías han marcado épocas: Celtics de los 60, Lakers y Celtics en los 80, Bulls en los 90, Spurs de 1999–2014, Warriors de 2015–2019.
+        </p>
+        <p>
+          La internacionalización es cada vez mayor, con estrellas como Dirk Nowitzki (Alemania), Manu Ginóbili (Argentina), Giannis Antetokounmpo (Grecia) y Nikola Jokić (Serbia).
+        </p>
+      </section>
+
+      <section id="recursos" class="section">
+        <header>
+          <h2>Recursos oficiales y de referencia</h2>
+        </header>
+        <ul class="links">
+          <li>
+            <a href="https://www.nba.com" target="_blank" rel="noopener noreferrer">Sitio oficial de la NBA</a>
+          </li>
+          <li>
+            <a href="https://www.youtube.com/@NBA" target="_blank" rel="noopener noreferrer">Canal oficial de YouTube de la NBA</a>
+          </li>
+          <li>
+            <a href="https://www.basketball-reference.com" target="_blank" rel="noopener noreferrer">Basketball Reference</a> — estadísticas históricas y actuales de referencia.
+          </li>
+        </ul>
+      </section>
+
+      <section id="jugadores" class="section">
+        <header>
+          <h2>Jugadores destacados</h2>
+          <p>
+            Busca por nombre o equipo para filtrar la tabla. Datos de ejemplo; consulta <a href="https://www.basketball-reference.com" target="_blank" rel="noopener noreferrer">Basketball Reference</a> para información completa.
+          </p>
+        </header>
+        <form class="filter-form" role="search" aria-label="Filtrar jugadores">
+          <label for="filter">Buscar jugador o equipo:</label>
+          <input id="filter" name="filter" type="search" inputmode="search" placeholder="Ej. LeBron o Lakers" />
+        </form>
+        <div class="table-wrapper" role="region" aria-labelledby="tabla-jugadores-titulo">
+          <table class="players-table">
+            <caption id="tabla-jugadores-titulo">Tabla de jugadores destacados (demo)</caption>
+            <thead>
+              <tr>
+                <th scope="col">Jugador</th>
+                <th scope="col">Equipo</th>
+                <th scope="col">Posición</th>
+                <th scope="col">All-Star</th>
+                <th scope="col">Años</th>
+              </tr>
+            </thead>
+            <tbody id="players-tbody">
+              <tr data-name="LeBron James" data-team="Los Angeles Lakers">
+                <th scope="row">LeBron James</th>
+                <td>Los Angeles Lakers</td>
+                <td>F</td>
+                <td>20x</td>
+                <td>2003–presente</td>
+              </tr>
+              <tr data-name="Stephen Curry" data-team="Golden State Warriors">
+                <th scope="row">Stephen Curry</th>
+                <td>Golden State Warriors</td>
+                <td>G</td>
+                <td>10x</td>
+                <td>2009–presente</td>
+              </tr>
+              <tr data-name="Nikola Jokic" data-team="Denver Nuggets">
+                <th scope="row">Nikola Jokić</th>
+                <td>Denver Nuggets</td>
+                <td>C</td>
+                <td>6x</td>
+                <td>2015–presente</td>
+              </tr>
+              <tr data-name="Michael Jordan" data-team="Chicago Bulls">
+                <th scope="row">Michael Jordan</th>
+                <td>Chicago Bulls</td>
+                <td>G</td>
+                <td>14x</td>
+                <td>1984–2003</td>
+              </tr>
+              <tr data-name="Kobe Bryant" data-team="Los Angeles Lakers">
+                <th scope="row">Kobe Bryant</th>
+                <td>Los Angeles Lakers</td>
+                <td>G</td>
+                <td>18x</td>
+                <td>1996–2016</td>
+              </tr>
+              <tr data-name="Tim Duncan" data-team="San Antonio Spurs">
+                <th scope="row">Tim Duncan</th>
+                <td>San Antonio Spurs</td>
+                <td>F/C</td>
+                <td>15x</td>
+                <td>1997–2016</td>
+              </tr>
+              <tr data-name="Giannis Antetokounmpo" data-team="Milwaukee Bucks">
+                <th scope="row">Giannis Antetokounmpo</th>
+                <td>Milwaukee Bucks</td>
+                <td>F</td>
+                <td>8x</td>
+                <td>2013–presente</td>
+              </tr>
+              <tr data-name="Luka Doncic" data-team="Dallas Mavericks">
+                <th scope="row">Luka Dončić</th>
+                <td>Dallas Mavericks</td>
+                <td>G</td>
+                <td>5x</td>
+                <td>2018–presente</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="contacto" class="section">
+        <header>
+          <h2>Contacto</h2>
+          <p>¿Tienes comentarios o sugerencias? Envíanos un mensaje.</p>
+        </header>
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-row">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" required placeholder="Tu nombre" />
+            <span class="error" id="error-nombre" aria-live="polite"></span>
+          </div>
+          <div class="form-row">
+            <label for="email">Correo electrónico</label>
+            <input id="email" name="email" type="email" required placeholder="tucorreo@ejemplo.com" />
+            <span class="error" id="error-email" aria-live="polite"></span>
+          </div>
+          <div class="form-row">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" required placeholder="Escribe tu mensaje"></textarea>
+            <span class="error" id="error-mensaje" aria-live="polite"></span>
+          </div>
+          <div class="form-row checkbox-row">
+            <input id="acepto" name="acepto" type="checkbox" required />
+            <label for="acepto">Acepto el tratamiento de mis datos para este contacto.</label>
+            <span class="error" id="error-acepto" aria-live="polite"></span>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn-primary">Enviar</button>
+            <p class="form-success" id="form-success" role="status" aria-live="polite" hidden>
+              ¡Gracias! Hemos recibido tu mensaje.
+            </p>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container">
+        <p>
+          Página no oficial de la NBA, solo con fines educativos. Datos de ejemplo. Visita
+          <a href="https://www.nba.com" target="_blank" rel="noopener noreferrer">nba.com</a>
+          y <a href="https://www.basketball-reference.com" target="_blank" rel="noopener noreferrer">Basketball Reference</a> para información completa.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+  </html>
+
+
