@@ -1,11 +1,14 @@
 :root {
-  --bg: #0b1220;
+  --bg: #1e335d;
   --card: #121a2b;
-  --text: #eef2f7;
-  --muted: #a8b3c7;
-  --primary: #1e90ff;
-  --accent: #ff3b3b;
-  --border: #22304b;
+  --text: #f8fafc;
+  --muted: #d1d5db;
+  --primary: #60a5fa;
+  --accent: #ef4444;
+  --border: #334155;
+  --button-bg: #1e40af;
+  --button-hover: #1e3a8a;
+  --button-text: #ffffff;
 }
 
 * {
@@ -75,7 +78,8 @@ html, body {
 .nav-list a:hover,
 .nav-list a:focus {
   background: var(--card);
-  outline: none;
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
 }
 
 .section {
@@ -133,7 +137,8 @@ h2 {
 .players-table caption {
   text-align: left;
   padding: 0.8rem 1rem;
-  color: var(--muted);
+  color: var(--text);
+  font-weight: 600;
 }
 
 .players-table th,
@@ -145,7 +150,8 @@ h2 {
 .players-table thead th {
   position: sticky;
   top: 0;
-  background: #0f1729;
+  background: #1e293b;
+  color: var(--text);
   z-index: 1;
 }
 
@@ -164,7 +170,7 @@ h2 {
   padding: 0.6rem 0.75rem;
   border-radius: 0.5rem;
   border: 1px solid var(--border);
-  background: #0e1628;
+  background: #1e293b;
   color: var(--text);
 }
 
@@ -189,8 +195,17 @@ h2 {
   padding: 0.6rem 0.75rem;
   border-radius: 0.5rem;
   border: 1px solid var(--border);
-  background: #0e1628;
+  background: #1e293b;
   color: var(--text);
+}
+
+.contact-form input[type="text"]:focus,
+.contact-form input[type="email"]:focus,
+.contact-form textarea:focus,
+.filter-form input[type="search"]:focus {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-color: var(--primary);
 }
 
 .form-actions {
@@ -199,23 +214,55 @@ h2 {
   gap: 1rem;
 }
 
+/* Botón de enviar con excelente contraste WCAG AA */
 .btn-primary {
-  background: var(--primary);
-  color: white;
+  background: var(--button-bg);
+  color: var(--button-text);
   border: none;
-  padding: 0.6rem 1rem;
+  padding: 0.75rem 1.5rem;
   border-radius: 0.5rem;
   cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  min-height: 44px; /* Tamaño mínimo para accesibilidad táctil */
 }
 
-.btn-primary:hover,
+.btn-primary:hover {
+  background: var(--button-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(30, 64, 175, 0.3);
+}
+
 .btn-primary:focus {
-  filter: brightness(1.05);
+  background: var(--button-hover);
+  outline: 3px solid #60a5fa;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 1px var(--button-bg);
+}
+
+.btn-primary:active {
+  background: #1e3a8a;
+  transform: translateY(0);
+}
+
+.btn-primary:disabled {
+  background: #64748b;
+  color: #94a3b8;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
 }
 
 .error {
   color: var(--accent);
   font-size: 0.9rem;
+}
+
+.required {
+  color: var(--accent);
+  font-weight: 600;
+  margin-left: 0.25rem;
 }
 
 .site-footer {
@@ -228,6 +275,9 @@ h2 {
   .grid.two-cols {
     grid-template-columns: 1fr;
   }
+  
+  .btn-primary {
+    width: 100%;
+    padding: 0.875rem 1.5rem;
+  }
 }
-
-
