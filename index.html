@@ -22,21 +22,19 @@
           loading="lazy"
         />
         <div class="title-block">
-          <h1>NBA</h1>
-          <p class="tagline">Historia, jugadores destacados y recursos</p>
+          <h1>NBA </h1>
         </div>
       </div>
-      <nav class="site-nav" aria-label="Navegación principal">
-        <ul class="container nav-list">
-          <li><a href="#que-es-nba">¿Qué es la NBA?</a></li>
-          <li><a href="#historia">Historia</a></li>
-          <li><a href="#recursos">Recursos</a></li>
-          <li><a href="#jugadores">Jugadores</a></li>
-          <li><a href="#contacto">Contacto</a></li>
-        </ul>
-      </nav>
     </header>
-
+    <nav class="site-nav">
+      <ul class="container nav-list">
+        <li><a href="#que-es-nba">¿Qué es la NBA?</a></li>
+        <li><a href="#historia">Historia</a></li>
+        <li><a href="#recursos">Recursos</a></li>
+        <li><a href="#jugadores">Jugadores</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
     <main id="contenido" class="container" role="main">
       <section id="que-es-nba" class="section">
         <header>
@@ -104,11 +102,11 @@
             Busca por nombre o equipo para filtrar la tabla. Datos de ejemplo.
           </p>
         </header>
-        <form class="filter-form" role="search" aria-label="Filtrar jugadores">
+        <form class="filter-form">
           <label for="filter">Buscar jugador o equipo:</label>
           <input id="filter" name="filter" type="search" inputmode="search" placeholder="Ej. LeBron o Lakers" />
         </form>
-        <div class="table-wrapper" role="region" aria-labelledby="tabla-jugadores-titulo">
+        <div class="table-wrapper" aria-labelledby="tabla-jugadores-titulo">
           <table class="players-table">
             <caption id="tabla-jugadores-titulo">Tabla de jugadores destacados (demo)</caption>
             <thead>
@@ -189,24 +187,19 @@
         </header>
         <form id="contact-form" class="contact-form" novalidate>
           <div class="form-row">
-            <label for="nombre">Nombre</label>
-            <input id="nombre" name="nombre" type="text" required placeholder="Tu nombre" />
+            <label for="nombre">Nombre <span class="required">*</span></label>
+            <input id="nombre" name="nombre" type="text" required placeholder="Roberto Morlaes" />
             <span class="error" id="error-nombre" aria-live="polite"></span>
           </div>
           <div class="form-row">
-            <label for="email">Correo electrónico</label>
+            <label for="email">Correo electrónico <span class="required">*</span></label>
             <input id="email" name="email" type="email" required placeholder="tucorreo@ejemplo.com" />
             <span class="error" id="error-email" aria-live="polite"></span>
           </div>
           <div class="form-row">
-            <label for="mensaje">Mensaje</label>
+            <label for="mensaje">Mensaje <span class="required">*</span></label>
             <textarea id="mensaje" name="mensaje" rows="5" required placeholder="Escribe tu mensaje"></textarea>
             <span class="error" id="error-mensaje" aria-live="polite"></span>
-          </div>
-          <div class="form-row checkbox-row">
-            <input id="acepto" name="acepto" type="checkbox" required />
-            <label for="acepto">Acepto el tratamiento de mis datos para este contacto.</label>
-            <span class="error" id="error-acepto" aria-live="polite"></span>
           </div>
           <div class="form-actions">
             <button type="submit" class="btn-primary">Enviar</button>
